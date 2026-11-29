@@ -72,7 +72,7 @@ cd mini-iam-pfe
 docker compose up -d
 ```
 
-Accès à la console d'administration : `http://<IP-de-la-VM>:8080`
+Accès à la console d'administration : `http:/192.168.56.10:8080`
 
 ## Auteure
 
