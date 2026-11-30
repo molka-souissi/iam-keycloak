@@ -41,7 +41,6 @@ Ce projet s'inscrit dans le cadre d'un travail de fin d'études en Master Audit 
 ## Structure du dépôt
 
 ```
-├── docker-compose.yml           Déploiement Keycloak + PostgreSQL
 ├── docs/
 │   ├── 01-architecture.md
 │   ├── 02-configuration-realm.md
