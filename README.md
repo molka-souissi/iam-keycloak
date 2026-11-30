@@ -54,15 +54,15 @@ Ce projet s'inscrit dans le cadre d'un travail de fin d'études en Master Audit 
 
 ## Résumé des résultats
 
-| Fonctionnalité | Statut | Preuve |
-|---|---|---|
-| Realm, groupes, rôles, utilisateurs | ✅ | `docs/02-configuration-realm.md` |
-| RBAC (rôles portés par le token JWT) | ✅ | `docs/04-oauth2-oidc.md` |
-| MFA / TOTP | ✅ | `docs/03-mfa-sso.md` |
-| Flux OAuth2 Authorization Code | ✅ | `docs/04-oauth2-oidc.md` |
-| Test d'accès autorisé / refusé | ✅ | `docs/04-oauth2-oidc.md` |
-| Journalisation des événements | ✅ | `docs/05-journalisation.md` |
-| Mapping ISO 27001:2022 | ✅ | `docs/06-mapping-iso27001.md` |
+| Fonctionnalité | Preuve |
+|---|---|
+| Realm, groupes, rôles, utilisateurs  | `docs/02-configuration-realm.md` |
+| RBAC (rôles portés par le token JWT)  | `docs/04-oauth2-oidc.md` |
+| MFA / TOTP  | `docs/03-mfa-sso.md` |
+| Flux OAuth2 Authorization Code  | `docs/04-oauth2-oidc.md` |
+| Test d'accès autorisé / refusé | `docs/04-oauth2-oidc.md` |
+| Journalisation des événements| `docs/05-journalisation.md` |
+| Mapping ISO 27001:2022  | `docs/06-mapping-iso27001.md` |
 
 ## Reproduire ce labo
 
